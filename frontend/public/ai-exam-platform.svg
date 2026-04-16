@@ -1,0 +1,8 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="32" fill="#111827"/>
+  <path d="M82 56L124 96L82 136L58 112L82 88V56Z" fill="#ef4444"/>
+  <path d="M174 72L138 108L174 144L198 120L174 96V72Z" fill="#1f2937"/>
+  <path d="M120 192L156 156L192 192L168 216L120 168V192Z" fill="#0ea5e9"/>
+  <path d="M56 180L100 136L132 168L88 212L56 180Z" fill="#fbbf24"/>
+  <text x="128" y="238" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" fill="#ffffff">AI EXAM PLATFORM</text>
+</svg>
